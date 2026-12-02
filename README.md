@@ -168,11 +168,11 @@ Compound mode is a session-level permission that allows the `1111` account pair 
 
 | Document | Format | Description |
 |----------|--------|-------------|
-| `docs/BitPads_Protocol_v2.md` | Markdown | BitPads meta-layer specification |
-| `docs/BitPads_Enhancement_Subprotocol_v2.md` | Markdown | C0 enhancement grammar and signal slots |
-| `docs/BitLedger_Protocol_v3.md` | Markdown | Core 40-bit financial protocol |
-| `docs/BitLedger_Universal_Domain.md` | Markdown | Universal domain generalisation |
-| `docs/BitLedger_CompoundMode_DesignNote.md` | Markdown | Compound mode design note |
+| `protocol docs/markdown/BitPads_Protocol_v2.md` | Markdown | BitPads meta-layer specification |
+| `protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md` | Markdown | C0 enhancement grammar and signal slots |
+| `protocol docs/markdown/BitLedger_Protocol_v3.md` | Markdown | Core 40-bit financial protocol |
+| `protocol docs/markdown/BitLedger_Universal_Domain.md` | Markdown | Universal domain generalisation |
+| `protocol docs/markdown/BitLedger_CompoundMode_DesignNote.md` | Markdown | Compound mode design note |
 
 ---
 
