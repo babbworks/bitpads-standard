@@ -1,1 +1,279 @@
-{"current":"none","repo":"https://github.com/babbworks/bitpads-standard","sections":[{"basis":{"quote":"BitPads is built on one observation: **every meaningful exchange of value between entities is a conservation law**. Money conserved. Mass conserved. Energy conserved. Data conserved.","source":"README.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"conservation","part":"genesis","published":false,"reviewed":"","sources":["README.md","protocol docs/markdown/BitPads_Protocol_v2.md","protocol docs/markdown/BitLedger_Protocol_v3.md","overviews/constrained-channels.md"],"state":"open","title":"Conservation: the starting inquiry","version":"none"},{"basis":{"quote":"Every bit carries meaning. No field in any layer is zero-padded or structurally unused. Reserved bits transmit as 1 to prevent zeroed trailing bytes.","source":"protocol docs/markdown/BitLedger_Protocol_v3.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"the-record","part":"fundamentals","published":false,"reviewed":"","sources":["protocol docs/markdown/BitLedger_Protocol_v3.md","overviews/bitledger-core.md"],"state":"open","title":"The 40-bit record","version":"none"},{"basis":{"quote":"Max Real Value = 33,554,431 × SF / 10^D","source":"protocol docs/markdown/BitLedger_Protocol_v3.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"value-encoding","part":"fundamentals","published":false,"reviewed":"","sources":["protocol docs/markdown/BitLedger_Protocol_v3.md","overviews/bitledger-core.md"],"state":"open","title":"Value encoding and the Master Formula","version":"none"},{"basis":{"quote":"From a single heartbeat byte to a fully identified, timestamped, valued, tasked civilisational record — in as few as one byte.","source":"protocol docs/markdown/BitPads_Protocol_v2.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"frame-pipeline","part":"fundamentals","published":false,"reviewed":"","sources":["protocol docs/markdown/BitPads_Protocol_v2.md","overviews/frame-pipeline.md","overviews/two-clis.md"],"state":"open","title":"Encode, transmit, decode","version":"none"},{"basis":{"quote":"That is 28 unconditional + 4 conditional = 32 — every C0 code usable given correct channel typing.","source":"overviews/enhancement-grammar.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"categories-and-slots","part":"elements","published":false,"reviewed":"","sources":["protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md","overviews/enhancement-grammar.md"],"state":"open","title":"Categories, slots, and the agreed set","version":"none"},{"basis":{"quote":"This document specifies the BitPads Enhancement Sub-Protocol — an optional module that attaches to any BitPads transmission to provide industrial-strength signalling, dynamic context management, legacy-compatible telegraph emulation, compact command sequencing, and nested transmission structures.","source":"protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"enhancement","part":"elements","published":false,"reviewed":"","sources":["protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md","overviews/enhancement-grammar.md"],"state":"open","title":"The Enhancement grammar","version":"none"},{"basis":{"quote":"BitLedger records are transport-agnostic. The 40-bit record is a self-contained payload. It can be carried inside any transport protocol without modification.","source":"protocol docs/markdown/BitLedger_Universal_Domain.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"compound-and-domain","part":"elements","published":false,"reviewed":"","sources":["protocol docs/markdown/BitLedger_Protocol_v3.md","protocol docs/markdown/BitLedger_Universal_Domain.md","protocol docs/markdown/BitLedger_CompoundMode_DesignNote.md","overviews/bitledger-core.md"],"state":"open","title":"Compound mode and the Universal Domain","version":"none"},{"basis":{"quote":"BitPads + BitLedger fills the gap that none of these address: an **open, binary-first, double-entry-native protocol** with session-layer CRC integrity, a universal domain extension that covers any conserved scalar, and a transmission spectrum that runs from one byte to a fully annotated record — deployable on a satellite link, an industrial bus, or a standard IP socket without format changes.","source":"README.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"verification","part":"critical","published":false,"reviewed":"","sources":["protocol docs/markdown/BitLedger_Protocol_v3.md","protocol docs/markdown/BitLedger_Universal_Domain.md","protocol docs/markdown/BitPads_Protocol_v2.md","overviews/constrained-channels.md","overviews/frame-pipeline.md"],"state":"open","title":"CRC-15, verification, and the transport as specified","version":"none"},{"basis":{"quote":"Version number, status, and whether it supersedes anything are the owner's decisions — they are left as TBD below, deliberately.","source":"spec/consolidated-spec-draft.md"},"changes":[{"date":"2026-12-02","note":"First version."}],"commit":"5e0a51c","id":"open-directions","part":"open","published":false,"reviewed":"","sources":["spec/consolidated-spec-draft.md","DESIGN.md","overviews/constrained-channels.md"],"state":"open","title":"Open directions: the spec, the mismatches, the Lab","version":"none"}],"versions":[{"documents":[{"path":"protocol docs/markdown/BitPads_Protocol_v2.md","role":"critical"},{"path":"protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md","role":"critical"},{"path":"protocol docs/markdown/BitLedger_Protocol_v3.md","role":"critical"},{"path":"protocol docs/markdown/BitLedger_Universal_Domain.md","role":"critical"},{"path":"protocol docs/markdown/BitLedger_CompoundMode_DesignNote.md","role":"critical"},{"path":"README.md","role":"supporting"},{"path":"DESIGN.md","role":"supporting"},{"path":"overviews/","role":"supporting"},{"path":"spec/consolidated-spec-draft.md","role":"supporting"},{"path":"bitledger/index.md","role":"supporting"}],"id":"none","label":"(no label)"}]}
+{
+  "current": "none",
+  "repo": "https://github.com/babbworks/bitpads-standard",
+  "sections": [
+    {
+      "basis": {
+        "quote": "BitPads is built on one observation: **every meaningful exchange of value between entities is a conservation law**. Money conserved. Mass conserved. Energy conserved. Data conserved.",
+        "source": "README.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "conservation",
+      "part": "genesis",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "README.md",
+        "protocol docs/markdown/BitPads_Protocol_v2.md",
+        "protocol docs/markdown/BitLedger_Protocol_v3.md",
+        "overviews/constrained-channels.md"
+      ],
+      "state": "open",
+      "title": "Conservation: the starting inquiry",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "Every bit carries meaning. No field in any layer is zero-padded or structurally unused. Reserved bits transmit as 1 to prevent zeroed trailing bytes.",
+        "source": "protocol docs/markdown/BitLedger_Protocol_v3.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "the-record",
+      "part": "fundamentals",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitLedger_Protocol_v3.md",
+        "overviews/bitledger-core.md"
+      ],
+      "state": "open",
+      "title": "The 40-bit record",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "Max Real Value = 33,554,431 \u00d7 SF / 10^D",
+        "source": "protocol docs/markdown/BitLedger_Protocol_v3.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "value-encoding",
+      "part": "fundamentals",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitLedger_Protocol_v3.md",
+        "overviews/bitledger-core.md"
+      ],
+      "state": "open",
+      "title": "Value encoding and the Master Formula",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "From a single heartbeat byte to a fully identified, timestamped, valued, tasked civilisational record \u2014 in as few as one byte.",
+        "source": "protocol docs/markdown/BitPads_Protocol_v2.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "frame-pipeline",
+      "part": "fundamentals",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitPads_Protocol_v2.md",
+        "overviews/frame-pipeline.md",
+        "overviews/two-clis.md"
+      ],
+      "state": "open",
+      "title": "Encode, transmit, decode",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "That is 28 unconditional + 4 conditional = 32 \u2014 every C0 code usable given correct channel typing.",
+        "source": "overviews/enhancement-grammar.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "categories-and-slots",
+      "part": "elements",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md",
+        "overviews/enhancement-grammar.md"
+      ],
+      "state": "open",
+      "title": "Categories, slots, and the agreed set",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "This document specifies the BitPads Enhancement Sub-Protocol \u2014 an optional module that attaches to any BitPads transmission to provide industrial-strength signalling, dynamic context management, legacy-compatible telegraph emulation, compact command sequencing, and nested transmission structures.",
+        "source": "protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "enhancement",
+      "part": "elements",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md",
+        "overviews/enhancement-grammar.md"
+      ],
+      "state": "open",
+      "title": "The Enhancement grammar",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "BitLedger records are transport-agnostic. The 40-bit record is a self-contained payload. It can be carried inside any transport protocol without modification.",
+        "source": "protocol docs/markdown/BitLedger_Universal_Domain.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "compound-and-domain",
+      "part": "elements",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitLedger_Protocol_v3.md",
+        "protocol docs/markdown/BitLedger_Universal_Domain.md",
+        "protocol docs/markdown/BitLedger_CompoundMode_DesignNote.md",
+        "overviews/bitledger-core.md"
+      ],
+      "state": "open",
+      "title": "Compound mode and the Universal Domain",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "BitPads + BitLedger fills the gap that none of these address: an **open, binary-first, double-entry-native protocol** with session-layer CRC integrity, a universal domain extension that covers any conserved scalar, and a transmission spectrum that runs from one byte to a fully annotated record \u2014 deployable on a satellite link, an industrial bus, or a standard IP socket without format changes.",
+        "source": "README.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "verification",
+      "part": "critical",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "protocol docs/markdown/BitLedger_Protocol_v3.md",
+        "protocol docs/markdown/BitLedger_Universal_Domain.md",
+        "protocol docs/markdown/BitPads_Protocol_v2.md",
+        "overviews/constrained-channels.md",
+        "overviews/frame-pipeline.md"
+      ],
+      "state": "open",
+      "title": "CRC-15, verification, and the transport as specified",
+      "version": "none"
+    },
+    {
+      "basis": {
+        "quote": "Version number, status, and whether it supersedes anything are the owner's decisions \u2014 they are left as TBD below, deliberately.",
+        "source": "spec/consolidated-spec-draft.md"
+      },
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "note": "First version."
+        }
+      ],
+      "commit": "5e0a51c",
+      "id": "open-directions",
+      "part": "open",
+      "published": true,
+      "reviewed": "",
+      "sources": [
+        "spec/consolidated-spec-draft.md",
+        "DESIGN.md",
+        "overviews/constrained-channels.md"
+      ],
+      "state": "open",
+      "title": "Open directions: the spec, the mismatches, the Lab",
+      "version": "none"
+    }
+  ],
+  "versions": [
+    {
+      "documents": [
+        {
+          "path": "protocol docs/markdown/BitPads_Protocol_v2.md",
+          "role": "critical"
+        },
+        {
+          "path": "protocol docs/markdown/BitPads_Enhancement_Subprotocol_v2.md",
+          "role": "critical"
+        },
+        {
+          "path": "protocol docs/markdown/BitLedger_Protocol_v3.md",
+          "role": "critical"
+        },
+        {
+          "path": "protocol docs/markdown/BitLedger_Universal_Domain.md",
+          "role": "critical"
+        },
+        {
+          "path": "protocol docs/markdown/BitLedger_CompoundMode_DesignNote.md",
+          "role": "critical"
+        },
+        {
+          "path": "README.md",
+          "role": "supporting"
+        },
+        {
+          "path": "DESIGN.md",
+          "role": "supporting"
+        },
+        {
+          "path": "overviews/",
+          "role": "supporting"
+        },
+        {
+          "path": "spec/consolidated-spec-draft.md",
+          "role": "supporting"
+        },
+        {
+          "path": "bitledger/index.md",
+          "role": "supporting"
+        }
+      ],
+      "id": "none",
+      "label": "(no label)"
+    }
+  ]
+}
